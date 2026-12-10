@@ -2,9 +2,9 @@
 
 Uma experiência de viagem em autocarro em português de Portugal, com vozes de passageiros, humor, anúncios do condutor e conteúdos culturais e turísticos.
 
-**Autor:** MrSantos (MrS) | **Distribuição prevista:** gratuita | **Plataforma:** Windows x64 | **Compatibilidade testada:** ETS2 1.62, DLC Coaches.
+**Autor:** MrSantos (MrS) | **Distribuição:** gratuita | **Plataforma:** Windows x64 | **Compatibilidade testada:** ETS2 1.62, DLC Coaches.
 
-**Estado:** preparação privada da publicação. A descarga ainda não está disponível; publicação pública pendente da confirmação dos direitos de distribuição.
+**Descarga oficial:** [MrS Portuguese Passenger Experience v1.0](https://github.com/Mr-santos/MrS-Portuguese-Passenger-Experience/releases/tag/v1.0). Na secção Assets, seleccione o pacote RAR para Windows x64.
 
 ## Funcionalidades
 - Anúncios do condutor: partida, aproximação, chegada e regresso.
@@ -23,7 +23,7 @@ Uma experiência de viagem em autocarro em português de Portugal, com vozes de 
 
 O SCS e a DLL são ambos necessários. Não coloque o RAR inteiro na pasta mod nem extraia, renomeie ou altere o SCS. Não desactive o antivírus. Consulte o LEIA-ME do RAR para configuração opcional e desinstalação.
 
-## Integridade do pacote preparado
+## Integridade do pacote
 Ficheiro: `MrS-Portuguese-Passenger-Experience-v1.0-Windows-x64.rar` (1961183500 bytes).
 
 SHA256: `2D7B68992B3A4017DD8BA4AE9A3DDCF44D22FE23B54DBD7BEA5EE1F1A75A7CF9`
