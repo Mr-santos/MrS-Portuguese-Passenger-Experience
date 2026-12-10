@@ -1,0 +1,34 @@
+MrS - Portuguese Passenger Experience v1.0
+LICENÇA DE UTILIZAÇÃO PROPRIETÁRIA | 2026
+© 2026 MrSantos (MrS) — Todos os direitos reservados / All rights reserved.
+
+1. Âmbito. Esta licença aplica-se exclusivamente às contribuições originais
+protegidas sobre as quais MrS detém os direitos necessários. Não reivindica
+propriedade sobre o ETS2, marcas, factos, anedotas tradicionais, materiais em
+domínio público ou recursos de terceiros. Ver CREDITOS.txt e LICENCAS.
+
+2. Autorização. É concedida uma licença gratuita, pessoal e não exclusiva
+para descarregar o pacote oficial, instalar, utilizar no ETS2 e conservar
+cópias de segurança para uso próprio. É permitida a divulgação da ligação
+oficial e a publicação de capturas e vídeos de jogo, sem disponibilizar
+os ficheiros do mod, sem prejuízo dos direitos de terceiros.
+
+3. Reservas. Salvo autorização prévia escrita do titular ou direito previsto
+na lei aplicável, não é permitido redistribuir, alojar em espelhos, vender,
+sublicenciar, extrair para reutilização, modificar para republicação ou
+integrar noutros produtos as contribuições protegidas do MrS. É proibida
+a falsa atribuição de autoria e a remoção dos avisos de autoria nessas cópias.
+O código-fonte não é disponibilizado sob uma licença de código aberto.
+
+4. Terceiros. As licenças aplicáveis aos componentes de terceiros mantêm-se
+integralmente em vigor, incluindo CC BY 3.0, Apache 2.0 e SCS SDK nos termos
+indicados nos respectivos ficheiros. Nenhuma disposição desta licença limita
+as permissões dessas licenças, os direitos legalmente irrenunciáveis ou as
+excepções legais. A utilização gratuita não implica transferência de direitos.
+
+5. Canais oficiais. Obter o pacote completo apenas através dos canais de
+distribuição autorizados pelo MrS. Partilhar a ligação oficial, não o RAR.
+
+6. O mod é disponibilizado tal como está, na medida permitida pela lei.
+Não são excluídos direitos obrigatórios nem responsabilidades que legalmente
+não possam ser excluídas. Não é um produto oficial da SCS Software.
